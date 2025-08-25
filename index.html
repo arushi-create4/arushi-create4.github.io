@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple Store</title>
+    <style>
+        /* Basic CSS for styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f4f4f4;
+        }
+        .header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        .products-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 2rem;
+            gap: 20px;
+        }
+        .product-card {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 300px;
+            text-align: center;
+            padding: 1rem;
+        }
+        .product-card img {
+            max-width: 100%;
+            height: auto;
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 1rem;
+        }
+        .product-card h3 {
+            margin: 0.5rem 0;
+        }
+        .product-card .price {
+            color: #555;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        .product-card button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 1rem;
+        }
+        .footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Welcome to My Simple Store</h1>
+        <p>Your one-stop shop for everything!</p>
+    </header>
+
+    <main class="products-container">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250" alt="Product 1">
+            <h3>Awesome Gadget</h3>
+            <p>A must-have gadget for your daily needs.</p>
+            <span class="price">$99.99</span>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250" alt="Product 2">
+            <h3>Super Cool Thing</h3>
+            <p>Improve your life with this amazing item.</p>
+            <span class="price">$49.50</span>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250" alt="Product 3">
+            <h3>Essential Item</h3>
+            <p>An everyday item you can't live without.</p>
+            <span class="price">$19.99</span>
+            <button>Add to Cart</button>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 My Simple Store</p>
+    </footer>
+
+</body>
+</html>
